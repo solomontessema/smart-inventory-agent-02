@@ -1,0 +1,7 @@
+openai
+langchain
+langgraph
+flask
+pandas
+python-dotenv
+langchain-community

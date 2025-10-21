@@ -1,0 +1,14 @@
+# .gitignore
+venv/
+__pycache__/
+*.pyc
+*.db
+.env
+logs/
+.vscode/
+.idea/
+.tox/
+.coverage
+.cache/
+*.log
+*.tmp
